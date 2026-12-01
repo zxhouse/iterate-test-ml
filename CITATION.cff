@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this testbed, please cite this testbed and the base preprint."
+title: "iterate-test-ml: exactly enumerated design landscapes for model selection under seed noise"
+authors:
+  - family-names: Kuraś
+    given-names: Paweł
+    affiliation: Kozminski University, Warsaw, Poland
+  - family-names: Kleczyński
+    given-names: Daniel
+    affiliation: Rzeszów University of Technology, Rzeszów, Poland
+license: MIT
+repository-code: "https://github.com/zxhouse/iterate-test-ml"
+references:
+  - type: article
+    title: "When does design thinking work? A convergence theorem for the iterate-test core"
+    authors:
+      - family-names: Kuraś
+        given-names: Paweł
+      - family-names: Michalski
+        given-names: Adrian
+      - family-names: Gerka
+        given-names: Alicja
+      - family-names: Organiściak
+        given-names: Patryk
+    year: 2026
+    url: "http://arxiv.org/abs/2611.03034"
+    identifiers:
+      - type: other
+        value: "arXiv:2611.03034"
