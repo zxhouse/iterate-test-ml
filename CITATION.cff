@@ -5,9 +5,14 @@ authors:
   - family-names: Kuraś
     given-names: Paweł
     affiliation: Kozminski University, Warsaw, Poland
+    orcid: "https://orcid.org/0000-0002-8658-0821"
   - family-names: Kleczyński
     given-names: Daniel
     affiliation: Rzeszów University of Technology, Rzeszów, Poland
+  - family-names: Warpechowski
+    given-names: Kamil
+    affiliation: Kozminski University, Warsaw, Poland
+    orcid: "https://orcid.org/0009-0005-2541-3797"
 license: MIT
 repository-code: "https://github.com/zxhouse/iterate-test-ml"
 references:

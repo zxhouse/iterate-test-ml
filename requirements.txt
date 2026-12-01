@@ -1,0 +1,8 @@
+numpy>=2.0
+scipy>=1.11
+pandas>=2.0
+matplotlib>=3.8
+torch>=2.2        # only to rebuild the MLP landscapes
+scikit-learn>=1.4 # only to rebuild the MLP landscapes (datasets)
+optuna>=4.0       # only for the TPE baseline
+pytest

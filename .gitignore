@@ -1,0 +1,11 @@
+data/
+logs/
+__pycache__/
+*.pyc
+paper/*.aux
+paper/*.log
+paper/*.blg
+paper/*.out
+paper/*.fdb_latexmk
+paper/*.fls
+.pytest_cache/

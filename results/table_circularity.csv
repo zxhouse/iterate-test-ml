@@ -1,0 +1,29 @@
+proto,policy,reg,over
+held-out runs,loop,0.126,0.225
+held-out runs,rea,0.193,0.322
+held-out runs,rea_adapt,0.124,0.23
+held-out runs,rea_top5,0.119,0.226
+held-out runs,rs,0.331,0.778
+held-out runs,rs_adapt,0.14,0.367
+held-out runs,ucb,0.12,0.221
+stored 2 runs,loop,0.013,-0.0
+stored 2 runs,rea,0.032,0.059
+stored 2 runs,rea_adapt,0.023,0.018
+stored 2 runs,rea_top5,0.0,0.002
+stored 2 runs,rs,0.173,0.279
+stored 2 runs,rs_adapt,0.064,0.064
+stored 2 runs,ucb,0.039,-0.001
+stored 3 runs,loop,0.015,0.002
+stored 3 runs,rea,0.066,0.101
+stored 3 runs,rea_adapt,0.016,0.017
+stored 3 runs,rea_top5,0.002,0.003
+stored 3 runs,rs,0.223,0.369
+stored 3 runs,rs_adapt,0.08,0.071
+stored 3 runs,ucb,0.016,0.0
+stored 8 runs,loop,0.007,0.002
+stored 8 runs,rea,0.115,0.153
+stored 8 runs,rea_adapt,0.007,0.003
+stored 8 runs,rea_top5,0.003,0.004
+stored 8 runs,rs,0.347,0.6
+stored 8 runs,rs_adapt,0.07,0.086
+stored 8 runs,ucb,0.007,-0.001

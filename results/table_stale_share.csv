@@ -1,0 +1,13 @@
+policy,stale_share
+loop,0.4495
+ls,0.0
+rea,0.094
+rea_adapt,0.4167
+rea_top5,0.2235
+rs,0.0
+rs_adapt,0.1078
+rs_top5,0.125
+tpe,0.3081
+tpe_adapt,0.4715
+tpe_top5,0.3937
+ucb,0.6148
